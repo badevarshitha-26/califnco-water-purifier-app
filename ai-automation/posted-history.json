@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-1796113772869",
+    "productId": "clf-pur-004",
+    "productName": "Califnco HydroMax 50 LPH Commercial RO Plant",
+    "imageUrl": "https://i.ibb.co/QvTyV8T4/purifier-commercial.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-004-1796113766604.jpg",
+    "caption": "🚀 Elevate your workspace with the Califnco HydroMax 50 LPH Commercial RO Plant – the heavy‑duty SS304 skid purifier built for offices, cafés & clinics. With dual 300 GPD membranes, it delivers crystal‑clear water at a rapid 50 L per hour, even when the incoming TDS spikes up to 3000 ppm.\n\n💧 Enjoy pure, safe drinking water for your team and customers while saving big – now only ₹32,500 (MRP ₹42,000)! Tap the Califnco app, place your order, and experience premium hydration instantly. 📲 Order now via the Califnco app!",
+    "whatsappCaption": "Pure water at ₹32,500! 🚰 Get the HydroMax 50 LPH Commercial RO Plant now – order via Califnco app. 📲",
+    "hashtags": [
+      "#Califnco",
+      "#HydroMax",
+      "#CommercialRO",
+      "#OfficeWater",
+      "#CafeLife",
+      "#ClinicCare",
+      "#PureWater",
+      "#SS304",
+      "#WaterPurifier",
+      "#CleanWaterIndia",
+      "#HealthFirst",
+      "#DrinkSafe",
+      "#WaterTech",
+      "#IndiaMade",
+      "#EcoFriendly"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796113772869",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-01T08:29:32.869Z"
+  },
+  {
     "id": "auto-1796112808474",
     "productId": "clf-pur-003",
     "productName": "Califnco SlimFlow Tankless Under-Sink RO",
