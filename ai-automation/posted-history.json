@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1796122419166",
+    "productId": "clf-pur-005",
+    "productName": "Califnco PureDrop 20L Gravity UF Purifier",
+    "imageUrl": "https://i.ibb.co/G3TxSbdx/purifier-gravity.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-005-1796122413179.jpg",
+    "caption": "💧 Say goodbye to electricity bills and hello to pure, crisp water! The Califnco PureDrop 20L Gravity UF Purifier delivers 0.01‑micron filtration with a 4000‑litre filter life – all without a plug. Perfect for busy Indian kitchens and offices. 🌟\n\n🚀 Ready for hassle‑free hydration? Tap the Califnco app, add to cart, and enjoy safe drinking water today! 📲",
+    "whatsappCaption": "PureDrop 20L Gravity UF – just ₹2799! Order now on the Califnco app 📲",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#GravityPurifier",
+      "#ZeroElectricity",
+      "#HealthyHydration",
+      "#IndianHomes",
+      "#BPAFree",
+      "#UFTechnology",
+      "#PureWater",
+      "#EcoFriendly",
+      "#KitchenEssentials",
+      "#StayHydrated",
+      "#CleanWaterIndia"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796122419166",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-01T10:53:39.166Z"
+  },
+  {
     "id": "auto-1796113772869",
     "productId": "clf-pur-004",
     "productName": "Califnco HydroMax 50 LPH Commercial RO Plant",
