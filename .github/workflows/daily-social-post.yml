@@ -1,0 +1,56 @@
+name: Califnco Daily AI Social Post (Instagram + WhatsApp)
+
+on:
+  schedule:
+    # Runs automatically every day at 10:00 AM IST (04:30 UTC) — ₹0 free GitHub Actions
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run in dry-run preview mode without publishing live'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  daily-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Daily AI Social Automation
+        working-directory: ai-automation
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          HF_API_TOKEN: ${{ secrets.HF_API_TOKEN }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          WAHA_BASE_URL: ${{ secrets.WAHA_BASE_URL }}
+          WAHA_API_KEY: ${{ secrets.WAHA_API_KEY }}
+          FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            npm run post:dry-run
+          else
+            npm run post:daily
+          fi
+
+      - name: Commit posted history so products never repeat
+        run: |
+          git config user.name "Califnco Social Bot"
+          git config user.email "bot@califnco.com"
+          git add ai-automation/posted-history.json || true
+          git diff --cached --quiet || git commit -m "chore(bot): record daily AI social post"
+          git push || true

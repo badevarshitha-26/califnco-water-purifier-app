@@ -1,0 +1,9 @@
+{
+  "name": "califnco-ai-social-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "post:daily": "node scripts/daily-post.mjs",
+    "post:dry-run": "node scripts/daily-post.mjs --dry-run"
+  }
+}

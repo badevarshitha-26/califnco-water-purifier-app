@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Public read catalog; authenticated admin writes
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+
+    // User profiles (Customer, Dealer, Admin)
+    match /users/{userId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update: if request.auth != null;
+    }
+
+    // Orders (Customer retail & Dealer bulk)
+    match /orders/{orderId} {
+      allow read, create, update: if request.auth != null;
+    }
+
+    // Service Desk bookings
+    match /service_bookings/{ticketId} {
+      allow read, create, update: if request.auth != null;
+    }
+
+    // Push & in-app notifications
+    match /notifications/{notifId} {
+      allow read, create, update: if request.auth != null;
+    }
+
+    // Daily AI social automation logs
+    match /automation_logs/{logId} {
+      allow read, create: if true;
+    }
+  }
+}

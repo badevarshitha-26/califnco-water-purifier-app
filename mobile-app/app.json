@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Califnco Water Purifier",
+    "slug": "califnco-water-purifier",
+    "owner": "varshitha_bade_26",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B82F5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.califnco.waterpurifier",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B82F5"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Califnco to detect your delivery and service address."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7b484029-0165-409b-add8-47eaf9f88a18"
+      }
+    }
+  }
+}
