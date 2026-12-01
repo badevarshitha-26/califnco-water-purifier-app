@@ -6,17 +6,20 @@ Complete **₹0-cost** technical assignment solution for **Califnco (Software De
 
 ```text
 califnco-water-purifier/
-├── mobile-app/                 # React Native (Expo + TypeScript) Android App (Customer + Dealer)
-├── admin-panel/                # React + Vite + Tailwind Admin Dashboard (Deployable live on Vercel)
+├── mobile-app-flutter/         # Flutter (Dart) Android App — Customer, Dealer B2B, OSM Maps, Live Firebase
+├── mobile-app/                 # React Native (Expo) Cross-Platform Version
+├── admin-panel/                # React + Vite + Tailwind Admin Dashboard (Live on Vercel)
 ├── ai-automation/              # Daily AI Instagram + WhatsApp Status Automation (n8n + WAHA + Node Runner)
-├── .github/workflows/          # ₹0 Cloud Daily Cron (10:00 AM IST via GitHub Actions)
-├── shared/                     # 56-Product Catalog JSON & shared TypeScript domain types
+├── .github/workflows/          # ₹0 Cloud Daily Social Cron + Automated Flutter APK Release Builder
+├── shared/                     # 56-Product Catalog JSON & shared domain types
 └── firestore.rules             # Firebase Firestore Security Rules
 ```
 
 ---
 
-## 1. Mobile App (`mobile-app/` — Android, React Native Expo)
+## 1. Mobile App (`mobile-app-flutter/` — Flutter + Dart, Android)
+
+- **Flutter Release APK Download:** https://github.com/badevarshitha-26/califnco-water-purifier-app/releases/download/flutter-apk-latest/app-release.apk
 
 - **56+ Realistic Water Care Products** across **5 categories**:
   - RO & UV Water Purifiers (14)

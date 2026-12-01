@@ -1,0 +1,51 @@
+name: Build Flutter Release Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'mobile-app-flutter/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Flutter (Stable)
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install Flutter dependencies
+        working-directory: mobile-app-flutter
+        run: flutter pub get
+
+      - name: Analyze Dart code
+        working-directory: mobile-app-flutter
+        run: flutter analyze --no-fatal-infos
+
+      - name: Build Release Android APK
+        working-directory: mobile-app-flutter
+        run: flutter build apk --release
+
+      - name: Upload APK as GitHub Release (Direct Download)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: flutter-apk-latest
+          name: Califnco Flutter Android APK (Latest)
+          body: Official release Android APK built with Flutter + Live Firebase + OpenStreetMap + EmailJS.
+          files: mobile-app-flutter/build/app/outputs/flutter-apk/app-release.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
