@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1796271054405",
+    "productId": "clf-pur-006",
+    "productName": "Califnco NeoSmart IoT RO+UV+Copper 10L",
+    "imageUrl": "https://i.ibb.co/1tM601Fv/purifier-copper-black.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-006-1796271048504.jpg",
+    "caption": "🚀 Meet the future of hydration – Califnco NeoSmart IoT RO+UV+Copper 10L! This sleek 10‑L stainless‑steel marvel blends 8‑stage purification with live TDS monitoring, Wi‑Fi & BLE alerts, and auto‑flush, so you sip pure, copper‑infused water every single time. 🌊✨\n\nTap the Califnco app, get instant filter alerts, and enjoy smart‑controlled purity at just ₹19,999 (MRP ₹26,999). Order now & transform your kitchen into a wellness hub! 📲💧",
+    "whatsappCaption": "Pure, smart water for just ₹19,999! Order now via the Califnco app. 🚰📲",
+    "hashtags": [
+      "#Califnco",
+      "#SmartWater",
+      "#ROpurifier",
+      "#PureDrinkingWater",
+      "#HealthyLiving",
+      "#IndianHomes",
+      "#WaterSafety",
+      "#EcoFriendly",
+      "#IoT",
+      "#HomeAppliances",
+      "#CleanWater",
+      "#WaterTech",
+      "#StayHydrated"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796271054405",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-03T04:10:54.405Z"
+  },
+  {
     "id": "auto-1796122419166",
     "productId": "clf-pur-005",
     "productName": "Califnco PureDrop 20L Gravity UF Purifier",
