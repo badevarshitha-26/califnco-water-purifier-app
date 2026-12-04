@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1796371467082",
+    "productId": "clf-pur-008",
+    "productName": "Califnco UnderSink Pro 800 GPD + 12L Tank",
+    "imageUrl": "https://i.ibb.co/dsHMSL0p/purifier-undersink-pro.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-008-1796371454519.jpg",
+    "caption": "💧 Say goodbye to bulky countertop bottles! The Califnco UnderSink Pro 800 GPD + 12L Tank slides sleekly under your counter, delivering 6‑stage RO+UV purity with a pressurised hydropneumatic boost. 🌟 Perfect for modern Indian kitchens and offices where space is premium and health is non‑negotiable.\n\n✨ Hidden power, visible results – enjoy crisp, clean water straight from a chrome goose‑neck tap. Grab yours now for ₹17,499 (MRP ₹23,999) and experience pure hydration.\n\n📱 Order instantly via the Califnco app and let pure water flow!",
+    "whatsappCaption": "🔥 Under‑Sink Pro 800 GPD – just ₹17,499! Order via Califnco app now!",
+    "hashtags": [
+      "#Califnco",
+      "#UnderSinkRO",
+      "#WaterPurifier",
+      "#HealthyLiving",
+      "#PureWater",
+      "#IndianHomes",
+      "#KitchenGoals",
+      "#HydroPneumatic",
+      "#ROplusUV",
+      "#EcoFriendly",
+      "#CleanWater",
+      "#HomeAppliances",
+      "#SmartKitchen"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796371467082",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-04T08:04:27.082Z"
+  },
+  {
     "id": "auto-1796362138805",
     "productId": "clf-pur-007",
     "productName": "Califnco CrystalClear 8L Compact RO+UF",
