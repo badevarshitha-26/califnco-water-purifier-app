@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-1796362138805",
+    "productId": "clf-pur-007",
+    "productName": "Califnco CrystalClear 8L Compact RO+UF",
+    "imageUrl": "https://califnco-admin.vercel.app/products/purifier-wall-white.jpg",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-007-1796362132529.jpg",
+    "caption": "💧 Say goodbye to hard water worries with the new Califnco CrystalClear 8L Compact RO+UF! Perfect for apartments & small families, this 6‑stage wonder delivers pure, refreshing water straight from your tap. 🌟\nAll the power of a full‑size system in a sleek 7.2 kg, wall‑mounted design—8 L capacity, 12 LPH flow, and TDS reduction from up to 2000 ppm. All at just ₹9,499 (MRP ₹13,999) 🛒 Tap the Califnco app now and bring crystal‑clear hydration home!",
+    "whatsappCaption": "Pure water, pocket‑friendly! 🌊 Califnco CrystalClear 8L – ₹9,499 only. Order now on the Califnco app!",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#ROPurifier",
+      "#HealthyLiving",
+      "#PureWater",
+      "#HomeEssentials",
+      "#ApartmentLiving",
+      "#SmallFamily",
+      "#EcoFriendly",
+      "#TDSFree",
+      "#WaterWellness",
+      "#CleanWaterIndia",
+      "#DrinkPure",
+      "#HydrationGoals",
+      "#KitchenDesign"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796362138805",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-04T05:28:58.805Z"
+  },
+  {
     "id": "auto-1796271054405",
     "productId": "clf-pur-006",
     "productName": "Califnco NeoSmart IoT RO+UV+Copper 10L",
