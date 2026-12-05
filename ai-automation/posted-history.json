@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1796478042155",
+    "productId": "clf-pur-009",
+    "productName": "Califnco HydroMax 100 LPH Industrial RO Plant",
+    "imageUrl": "https://califnco-admin.vercel.app/products/purifier-commercial-100.jpg",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-009-1796477970665.jpg",
+    "caption": "🚀 Power up your premises with the Califnco HydroMax 100 LPH Industrial RO Plant! Perfect for schools, hospitals, restaurants & factories, this FRP‑vessel marvel delivers crystal‑clear, safe water at a massive 100 LPH. 🌟 With a 4021 BW Industrial membrane, CRI vertical multistage pump and a digital auto‑flush panel, you get unmatched reliability and zero hassle. 💧\n\nGrab it now for just ₹54,999 (MRP ₹68,000) and experience premium purity. 📲 Order instantly through the Califnco app and keep your team hydrated and healthy!",
+    "whatsappCaption": "HydroMax 100 LPH – ₹54,999! 📲 Order via the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#ROPlant",
+      "#IndustrialRO",
+      "#CleanWater",
+      "#SafeWater",
+      "#HealthyLiving",
+      "#SchoolSafety",
+      "#HospitalCare",
+      "#RestaurantHygiene",
+      "#FactoryEfficiency",
+      "#MadeInIndia",
+      "#PureWater"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796478042155",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-05T13:40:42.155Z"
+  },
+  {
     "id": "auto-1796371467082",
     "productId": "clf-pur-008",
     "productName": "Califnco UnderSink Pro 800 GPD + 12L Tank",
