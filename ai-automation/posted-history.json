@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1796565055332",
+    "productId": "clf-pur-010",
+    "productName": "Califnco BioAlkaline B12+ RO+UV+UF 14L",
+    "imageUrl": "https://i.ibb.co/vvTLZGJ8/purifier-wall-white.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-010-1796565043460.jpg",
+    "caption": "💧 Meet the new powerhouse for your home – the Califnco BioAlkaline B12+ RO+UV+UF 14L! With an 8‑stage filtration system, ORP antioxidant boost and an alkaline mineralizer, every sip is pure, healthy, and energising. Perfect for large families, it delivers 18 LPH of crystal‑clear water straight from a detachable, food‑grade tank. 🌿✨",
+    "whatsappCaption": "₹15,999 for 14 L premium purity! Order now via Califnco app 🚀",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#AlkalineWater",
+      "#ROPurifier",
+      "#HealthyHydration",
+      "#CleanWater",
+      "#FamilyHealth",
+      "#IndianMoms",
+      "#EcoFriendlyLiving",
+      "#StayHydrated",
+      "#PureWater",
+      "#B12Plus",
+      "#HomeEssentials"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796565055332",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-06T13:50:55.332Z"
+  },
+  {
     "id": "auto-1796478042155",
     "productId": "clf-pur-009",
     "productName": "Califnco HydroMax 100 LPH Industrial RO Plant",
