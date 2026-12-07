@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1796659243637",
+    "productId": "clf-pur-011",
+    "productName": "Califnco PureUV+UF Direct Municipal Purifier",
+    "imageUrl": "https://califnco-admin.vercel.app/products/purifier-wall-white.jpg",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-011-1796659230807.jpg",
+    "caption": "💧 Say goodbye to water wastage with the Califnco PureUV+UF Direct Municipal Purifier! Ideal for sweet municipal water (<300 ppm), it blends UV, UF & carbon tech to give you crystal‑clear sip after sip. 🌟 Zero‑reject, 8 L capacity, 11W Philips quartz UV lamp – pure, safe, and eco‑friendly. 🌱\n\nTap the 📲 Califnco app now, grab it at just ₹7,499 (MRP ₹10,999) and bring home the purity your family deserves. Limited stock – order today!",
+    "whatsappCaption": "Pure water, zero waste! 💦 Only ₹7,499 – order now on the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#PureUVUF",
+      "#ZeroWasteWater",
+      "#IndianHomes",
+      "#HealthyLiving",
+      "#WaterPurifierIndia",
+      "#UVUF",
+      "#CleanWater",
+      "#SafeWater",
+      "#TDSBelow300",
+      "#EcoFriendly",
+      "#StayHydrated",
+      "#HomeAppliances",
+      "#KitchenEssentials"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796659243637",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-07T16:00:43.637Z"
+  },
+  {
     "id": "auto-1796565055332",
     "productId": "clf-pur-010",
     "productName": "Califnco BioAlkaline B12+ RO+UV+UF 14L",
