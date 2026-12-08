@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1796744988060",
+    "productId": "clf-pur-012",
+    "productName": "Califnco BlackEdition Hot & Normal RO 10L",
+    "imageUrl": "https://i.ibb.co/twHvVs47/purifier-copper-black.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-012-1796744965362.jpg",
+    "caption": "🔥 Meet the new Califnco BlackEdition Hot & Normal RO 10L – 7‑stage RO+UV+Copper magic in a sleek black finish. Get instant 80°C hot water or pure ambient water on demand, all with a child‑safety lock for peace of mind. 🌟\n\n💧 10 L capacity (8 L normal + 2 L hot), 550W heater, 36W RO, and preset 45°C/80°C. Grab it now for ₹22,999 (MRP ₹29,999) and upgrade your home or office. 📲 Order now via the Califnco app!",
+    "whatsappCaption": "💧 Instant 80°C hot water & pure RO water – only ₹22,999! Order now on the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#ROPurifier",
+      "#HotWater",
+      "#CleanIndia",
+      "#HealthyLiving",
+      "#PureWaterIndia",
+      "#SmartKitchen",
+      "#EcoFriendly",
+      "#HomeAppliance",
+      "#StayHydrated",
+      "#IndianHomes",
+      "#DrinkSafe"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796744988060",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-08T15:49:48.060Z"
+  },
+  {
     "id": "auto-1796659243637",
     "productId": "clf-pur-011",
     "productName": "Califnco PureUV+UF Direct Municipal Purifier",
