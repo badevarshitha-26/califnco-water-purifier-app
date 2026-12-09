@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1796840256681",
+    "productId": "clf-pur-013",
+    "productName": "Califnco HydroMax 25 LPH Semi-Commercial RO",
+    "imageUrl": "https://i.ibb.co/YBkZ4Vdv/purifier-commercial.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-013-1796840247006.jpg",
+    "caption": "💧✨ Meet the Califnco HydroMax 25 LPH – the sleek, semi‑commercial RO that fits perfectly on any wall or counter. Ideal for small offices, clinics, and modern Indian spaces, it delivers crystal‑clear water at 25 L per hour with dual 100 GPD membranes and a 300 GPD booster pump. 🚀\n\nStay hydrated, stay healthy, and enjoy pure taste without the bulk. Grab yours now for just ₹19,999 (MRP ₹26,500) and order instantly via the Califnco app! 📲💙",
+    "whatsappCaption": "₹19,999 for HydroMax 25 LPH RO – pure water for offices & clinics! Order now on the Califnco app 📲",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#ROWater",
+      "#OfficeWater",
+      "#ClinicWater",
+      "#CleanDrinkingWater",
+      "#HealthFirst",
+      "#HydroMax",
+      "#PureWater",
+      "#SafeWater",
+      "#EcoFriendly",
+      "#PremiumPurifier",
+      "#StayHydrated",
+      "#CalifncoHydroMax"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796840256681",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-09T18:17:36.681Z"
+  },
+  {
     "id": "auto-1796744988060",
     "productId": "clf-pur-012",
     "productName": "Califnco BlackEdition Hot & Normal RO 10L",
