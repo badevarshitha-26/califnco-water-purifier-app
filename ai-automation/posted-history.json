@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1796932956361",
+    "productId": "clf-pur-014",
+    "productName": "Califnco EcoGravity 16L Student Purifier",
+    "imageUrl": "https://i.ibb.co/JRxHNm4c/purifier-gravity.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pur-014-1796932950674.jpg",
+    "caption": "💧 Meet the Califnco EcoGravity 16L Student Purifier – your on‑the‑go hydration hero! Lightweight at just 2.4 kg, this 4‑stage gravity filter fits perfectly in hostels, PGs & travel bags, delivering pure, safe water without any electricity. 🌿✨\nStay refreshed and focused on studies or adventures – just fill, wait, and sip! Order now via the Califnco app and enjoy pure water wherever you are.",
+    "whatsappCaption": "Pure water on the move! 🌟 16 L EcoGravity just ₹2199 – order now via the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#GravityFilter",
+      "#HostelLife",
+      "#PGLiving",
+      "#TravelEssentials",
+      "#SafeDrinkingWater",
+      "#EcoFriendly",
+      "#PureWater",
+      "#HealthyHydration",
+      "#IndianStudents",
+      "#NonElectric",
+      "#CleanWater",
+      "#StayHydrated"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1796932956361",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-10T20:02:36.361Z"
+  },
+  {
     "id": "auto-1796840256681",
     "productId": "clf-pur-013",
     "productName": "Califnco HydroMax 25 LPH Semi-Commercial RO",
