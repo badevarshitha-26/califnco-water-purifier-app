@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797023833340",
+    "productId": "clf-dis-001",
+    "productName": "Califnco LuxeLoad Bottom-Loading Water Dispenser",
+    "imageUrl": "https://i.ibb.co/60V87c4y/dispenser-bottom-load.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-001-1797023827240.jpg",
+    "caption": "✨ Meet the Califnco LuxeLoad – the ultimate bottom‑loading water dispenser that lets you enjoy hot tea, fresh cold water, or a chilled glass in seconds. No more heavy lifting; the hidden 20 L bottle cabinet slides in smoothly, keeping your space sleek and clutter‑free. 🔥❄️\nGrab it now for just ₹14,999 (MRP ₹19,999) and upgrade your kitchen or office. Tap the 👉 Califnco app, select ‘LuxeLoad’, and sip the luxury! 🚀",
+    "whatsappCaption": "Califnco LuxeLoad Bottom‑Loading Dispenser – Only ₹14,999! Order now on the Califnco app. 📲",
+    "hashtags": [
+      "#Califnco",
+      "#LuxeLoad",
+      "#WaterDispenser",
+      "#BottomLoading",
+      "#IndianHomes",
+      "#KitchenEssentials",
+      "#OfficeRefresh",
+      "#PureWater",
+      "#StayHydrated",
+      "#HealthyLiving",
+      "#SmartAppliance",
+      "#EcoFriendly",
+      "#MadeInIndia"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797023833339",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-11T21:17:13.340Z"
+  },
+  {
     "id": "auto-1796932956361",
     "productId": "clf-pur-014",
     "productName": "Califnco EcoGravity 16L Student Purifier",
