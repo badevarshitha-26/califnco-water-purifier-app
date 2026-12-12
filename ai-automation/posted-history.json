@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797105520207",
+    "productId": "clf-dis-002",
+    "productName": "Califnco FrostCabin Top-Load Dispenser + Fridge",
+    "imageUrl": "https://i.ibb.co/b5fw4DvK/dispenser-top-load.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-002-1797105510845.jpg",
+    "caption": "💧 Meet the Califnco FrostCabin Top‑Load Dispenser + Fridge – your all‑in‑one solution for instant hot & cold water, plus a 20L refrigerated mini‑cabinet to keep drinks fresh! 🌟 Classic standing design, heavy‑duty ABS + GI side, and sleek cooling (3 L/hr) & heating (5 L/hr) performance. All this for just ₹10,499 (MRP ₹14,499) – pure luxury at a smart price. 🚀\n\nTap the Califnco app now, add to cart, and bring pure, chilled, and hot water straight to your kitchen or office today! 📲✨",
+    "whatsappCaption": "Califnco FrostCabin Top‑Load: Hot & Cold water + 20L mini‑fridge – ₹10,499! Order now via the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#PureWater",
+      "#HealthyLiving",
+      "#IndianHomes",
+      "#KitchenEssentials",
+      "#TopLoading",
+      "#ColdWater",
+      "#HotWater",
+      "#EcoFriendly",
+      "#CleanWater",
+      "#Hydration",
+      "#SmartAppliance"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797105520207",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-12T19:58:40.207Z"
+  },
+  {
     "id": "auto-1797023833340",
     "productId": "clf-dis-001",
     "productName": "Califnco LuxeLoad Bottom-Loading Water Dispenser",
