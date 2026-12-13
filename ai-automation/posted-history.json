@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797189938245",
+    "productId": "clf-dis-003",
+    "productName": "Califnco AeroDesk Tabletop Touch Dispenser",
+    "imageUrl": "https://i.ibb.co/8Dd5C6Qr/dispenser-tabletop.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-003-1797189932580.jpg",
+    "caption": "💧 Meet the Califnco AeroDesk Tabletop Touch Dispenser – your sleek side‑kick for instant hot, warm, ambient or icy‑cold water at a tap! Compact, digital, and powered by 1800W instant‑heat tech, it fits perfectly on any countertop or office desk. 🌟\n\n🔥 Choose from 4 temperature presets with a simple capacitive touch, and enjoy pure, refreshing water wherever you are. All this for just ₹8999 (MRP ₹12999) – a smart, stylish upgrade for your home or workspace. 📲 Order now via the Califnco app and sip the difference!",
+    "whatsappCaption": "💧 AeroDesk Touch Dispenser – Hot, Cold, Warm, Boiling at ₹8999! 📲 Order now on the Califnco app!",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#PureWater",
+      "#HealthyLiving",
+      "#IndiaHome",
+      "#KitchenEssentials",
+      "#TabletopDispenser",
+      "#TouchlessTech",
+      "#HotAndCold",
+      "#EcoFriendly",
+      "#StayHydrated",
+      "#CleanWater",
+      "#SmartHome"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797189938245",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-13T19:25:38.245Z"
+  },
+  {
     "id": "auto-1797105520207",
     "productId": "clf-dis-002",
     "productName": "Califnco FrostCabin Top-Load Dispenser + Fridge",
