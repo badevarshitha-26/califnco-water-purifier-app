@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797283619309",
+    "productId": "clf-dis-004",
+    "productName": "Califnco GlacierSS 60L Commercial Water Cooler",
+    "imageUrl": "https://i.ibb.co/fYCqC5qp/cooler-stainless.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-004-1797283613528.jpg",
+    "caption": "Introducing the Califnco GlacierSS 60L Commercial Water Cooler – the ultimate blend of durability and refreshment! 💎💧 With a full SS304 body and dual heavy‑brass chrome taps, it delivers chilled water at 40 L/hr, perfect for offices and busy homes. 🌟\n\nStay cool, stay green – our eco‑friendly R134a refrigerant keeps your water pure while caring for the planet. 🌍✨ All this at just ₹35,999 (MRP ₹44,500). Ready to upgrade? Tap the Califnco app now and bring the glacier to your space! 📱❄️",
+    "whatsappCaption": "GlacierSS 60L Cooler – 60L, 40L/hr, dual taps @ ₹35,999! Order now on the Califnco app. 📲❄️",
+    "hashtags": [
+      "#Califnco",
+      "#WaterCooler",
+      "#PureWater",
+      "#OfficeEssentials",
+      "#HealthyHydration",
+      "#EcoFriendly",
+      "#SS304",
+      "#MadeInIndia",
+      "#CleanWater",
+      "#HydrationStation",
+      "#StayCool",
+      "#PremiumPurifier",
+      "#IndianHomes"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797283619309",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-14T21:26:59.309Z"
+  },
+  {
     "id": "auto-1797189938245",
     "productId": "clf-dis-003",
     "productName": "Califnco AeroDesk Tabletop Touch Dispenser",
