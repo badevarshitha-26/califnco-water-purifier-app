@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797381567411",
+    "productId": "clf-dis-005",
+    "productName": "Califnco GlacierSS 150L Heavy Water Cooler",
+    "imageUrl": "https://i.ibb.co/QFrW9Dm4/cooler-stainless.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-005-1797381561994.jpg",
+    "caption": "💧 Meet the powerhouse: Califnco GlacierSS 150L Heavy Water Cooler – 150 L storage, 80 L/hr cooling, 2 stainless faucets and sleek 45mm CFC‑Free PUF insulation. Perfect for homes & offices! ✨ Stay refreshed, stay safe. Order now via the Califnco app and enjoy pure, chilled water at your fingertips. 📲",
+    "whatsappCaption": "💦 GlacierSS 150L Cooler – ₹56,500! Order now on the Califnco app. 📱",
+    "hashtags": [
+      "#Califnco",
+      "#WaterCooler",
+      "#PureWater",
+      "#IndiaHomes",
+      "#OfficeEssentials",
+      "#StayHydrated",
+      "#PremiumWater",
+      "#EcoFriendly",
+      "#CFCFree",
+      "#StainlessSteel",
+      "#CoolWater",
+      "#HealthyLiving",
+      "#HydrationStation"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797381567410",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-16T00:39:27.411Z"
+  },
+  {
     "id": "auto-1797283619309",
     "productId": "clf-dis-004",
     "productName": "Califnco GlacierSS 60L Commercial Water Cooler",
