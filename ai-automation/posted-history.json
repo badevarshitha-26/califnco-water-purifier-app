@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797435299390",
+    "productId": "clf-dis-006",
+    "productName": "Califnco BottomLoad Built-in RO Dispenser",
+    "imageUrl": "https://i.ibb.co/1YyVpPcR/dispenser-bottom-load.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-006-1797435286925.jpg",
+    "caption": "💧 Experience pure, instant hydration with the Califnco BottomLoad Built‑in RO Dispenser – a 5‑stage RO+UV powerhouse that delivers hot, ambient & cold water straight from your pipeline. No bottles, no hassle, just fresh water at the touch of a button! 🌟\n\n🔥 Enjoy steaming hot tea, chilled drinks, or room‑temperature water anytime, while the child‑lock and stainless‑steel 12L tank keep your family safe and the kitchen sleek. All this for just ₹24,499 (MRP ₹31,999) – a limited‑time offer you can’t miss! 📱 Tap the link in bio or order now via the Califnco app and upgrade your home hydration game today.",
+    "whatsappCaption": "Pure hot, cold & ambient water on tap – only ₹24,499! Order now via the Califnco app 🌊",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#RODispenser",
+      "#HealthyLiving",
+      "#PureWater",
+      "#HomeEssentials",
+      "#KitchenGoals",
+      "#StayHydrated",
+      "#IndianHomes",
+      "#EcoFriendly",
+      "#NoBottles",
+      "#HotColdWater",
+      "#UVProtection"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797435299390",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-16T15:34:59.390Z"
+  },
+  {
     "id": "auto-1797381567411",
     "productId": "clf-dis-005",
     "productName": "Califnco GlacierSS 150L Heavy Water Cooler",
