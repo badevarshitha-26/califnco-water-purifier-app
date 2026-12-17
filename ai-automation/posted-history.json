@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797505920496",
+    "productId": "clf-dis-007",
+    "productName": "Califnco ClassicTop Standard Water Dispenser",
+    "imageUrl": "https://i.ibb.co/vvcSRTmL/dispenser-top-load.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-007-1797505915361.jpg",
+    "caption": "💧 Experience the luxury of pure, chilled, and steaming‑hot water at your fingertips with the Califnco ClassicTop Standard Water Dispenser! 🌟 This economical 3‑tap top‑loading marvel boasts an 18L dry‑storage cabinet, perfect for families who value convenience and style. 💦",
+    "whatsappCaption": "Pure water at just ₹8,299! 🌟 Tap the Califnco app & order now!",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#PureWater",
+      "#HealthyLiving",
+      "#Hydration",
+      "#HomeEssentials",
+      "#KitchenGoals",
+      "#IndianHomes",
+      "#EcoFriendly",
+      "#TopLoading",
+      "#Dispenser",
+      "#PureTaste",
+      "#StayHydrated"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797505920496",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-17T11:12:00.496Z"
+  },
+  {
     "id": "auto-1797435299390",
     "productId": "clf-dis-006",
     "productName": "Califnco BottomLoad Built-in RO Dispenser",
