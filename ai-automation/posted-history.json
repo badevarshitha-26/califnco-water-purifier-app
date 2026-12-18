@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797590670105",
+    "productId": "clf-dis-008",
+    "productName": "Califnco MiniChill Countertop Dispenser",
+    "imageUrl": "https://califnco-admin.vercel.app/products/dispenser-tabletop.jpg",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-008-1797590664274.jpg",
+    "caption": "Meet the new Califnco MiniChill Countertop Dispenser – the sleek, space‑saving hero for studios, bedrooms, and cozy cabins! 🌿✨ Its compact tabletop design delivers instant hot ☕️ and cold ❄️ water, perfect for every sip you crave. \n\nPacked with a 520 W motor, whisper‑quiet <38 dB operation, and weighing just 6.8 kg, MiniChill fits anywhere without the noise. All yours for ₹6,499 (MRP ₹8,999) – a premium upgrade at a smart price. 📲 Tap the Califnco app now to order and enjoy pure, refreshing water at your fingertips!",
+    "whatsappCaption": "MiniChill Countertop Dispenser – Hot & Cold at just ₹6499! 🌟 Order now on the Califnco app.\nCompact power, zero compromise. Grab yours today!",
+    "hashtags": [
+      "#Califnco",
+      "#MiniChill",
+      "#WaterPurifierIndia",
+      "#HealthyHydration",
+      "#PureWater",
+      "#HomeEssentials",
+      "#TabletopDispenser",
+      "#HotColdWater",
+      "#CompactDesign",
+      "#StudioLife",
+      "#BedroomEssentials",
+      "#SmallSpaceLiving",
+      "#EcoFriendlyLiving"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797590670105",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-18T10:44:30.105Z"
+  },
+  {
     "id": "auto-1797505920496",
     "productId": "clf-dis-007",
     "productName": "Califnco ClassicTop Standard Water Dispenser",
