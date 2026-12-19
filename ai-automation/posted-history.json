@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-1797675373503",
+    "productId": "clf-dis-009",
+    "productName": "Califnco GlacierSS 40L Cooler + Built-in UV",
+    "imageUrl": "https://califnco-admin.vercel.app/products/cooler-stainless.jpg",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-009-1797675307675.jpg",
+    "caption": "💧 Meet the ultimate hydration hero – the Califnco GlacierSS 40L Cooler with Built‑in UV! 🌟 40 L of stainless‑steel storage, chilled at 20 LPH, and a triple‑action purification (Sediment + Carbon + UV) that guarantees crystal‑clear, safe water for your home or office. 💦✨\n\nUpgrade your space with a sleek SS304 rust‑proof body and dual taps for instant hot, cold, or room‑temp water. All this premium performance at just ₹31,499 (MRP ₹39,999). Ready to sip smarter? 📲 Order now via the Califnco app and enjoy pure, chilled water at the touch of a button!",
+    "whatsappCaption": "🚰 Califnco GlacierSS 40L Cooler – Pure water, perfect chill! Only ₹31,499. Order now on the Califnco app!",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#CleanWater",
+      "#HealthFirst",
+      "#UVPurifier",
+      "#CarbonFiltration",
+      "#StainlessSteelCooler",
+      "#OfficeEssentials",
+      "#HomeAppliances",
+      "#Hydration",
+      "#PureWater",
+      "#EcoFriendly",
+      "#StayHydrated",
+      "#HealthyLiving",
+      "#DrinkPure"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797675373503",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-19T10:16:13.503Z"
+  },
+  {
     "id": "auto-1797590670105",
     "productId": "clf-dis-008",
     "productName": "Califnco MiniChill Countertop Dispenser",
