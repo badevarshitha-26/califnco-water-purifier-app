@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797762030563",
+    "productId": "clf-dis-010",
+    "productName": "Califnco SparklePro Sparkling & Chilled Dispenser",
+    "imageUrl": "https://i.ibb.co/ynzr4t2B/dispenser-tabletop.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-dis-010-1797762025115.jpg",
+    "caption": "✨ Meet the Califnco SparklePro – your new countertop companion that serves chilled, hot, and sparkling soda water at the touch of a button! 🍹❄️☕️ With a sleek Pearl White & Brushed Silver finish and an OLED touch display, it’s a statement piece for any lounge or modern kitchen. 🚀\n\nUpgrade your hydration game with CO₂ carbonation, ice‑bank cooling at 4°C, and instant hot water for tea or coffee. All this luxury for just ₹29,999 (MRP ₹38,999). Ready to sip in style?\n\n📲 Order now via the Califnco app and bring sparkling elegance home today!",
+    "whatsappCaption": "SparklePro at ₹29,999 – chilled, hot & sparkling water on demand! 📲 Order now on Califnco app",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#HealthyLiving",
+      "#SparklingWater",
+      "#ChilledWater",
+      "#HomeAppliances",
+      "#KitchenGoals",
+      "#TabletopDispenser",
+      "#PremiumLiving",
+      "#IndianHomes",
+      "#EcoFriendly",
+      "#StayHydrated",
+      "#LuxuryLifestyle"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797762030563",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-20T10:20:30.563Z"
+  },
+  {
     "id": "auto-1797675373503",
     "productId": "clf-dis-009",
     "productName": "Califnco GlacierSS 40L Cooler + Built-in UV",
