@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797855197449",
+    "productId": "clf-pmp-001",
+    "productName": "Califnco TurboFlow 100 GPD RO Booster Pump",
+    "imageUrl": "https://i.ibb.co/LDm5dLdm/pump-100gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-001-1797855186039.jpg",
+    "caption": "🚀 Boost your water flow with the Califnco TurboFlow 100 GPD RO Booster Pump! 100% pure copper‑wound 24V DC motor delivers 125 PSI pressure, perfect for homes and offices. 🌟\n\nGrab it now for just ₹1499 (MRP ₹2499) and experience uninterrupted pure water. Tap the Califnco app to order instantly! 📲",
+    "whatsappCaption": "TurboFlow Pump @ ₹1499! 🚀\nOrder now via the Califnco app 📱",
+    "hashtags": [
+      "#Califnco",
+      "#TurboFlow",
+      "#WaterPurifier",
+      "#BoosterPump",
+      "#PureWater",
+      "#IndianHomes",
+      "#HealthyLiving",
+      "#CleanWater",
+      "#ROBooster",
+      "#EcoFriendly",
+      "#HomeAppliances",
+      "#WaterSolution",
+      "#DrinkPure"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797855197448",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-21T12:13:17.449Z"
+  },
+  {
     "id": "auto-1797762030563",
     "productId": "clf-dis-010",
     "productName": "Califnco SparklePro Sparkling & Chilled Dispenser",
