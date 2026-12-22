@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1797940721072",
+    "productId": "clf-pmp-002",
+    "productName": "Califnco ForcePro 300 GPD Commercial RO Pump",
+    "imageUrl": "https://i.ibb.co/h1yDxJtZ/pump-300gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-002-1797940703299.jpg",
+    "caption": "💧 Meet the powerhouse behind pure water for your business! The Califnco ForcePro 300 GPD Commercial RO Pump delivers robust 36V DC performance with a heavy‑duty diaphragm and aluminum cooling fins—ideal for offices, restaurants, and clinics that can’t compromise on hygiene. 🚀\n\nGrab it now for just ₹3799 (MRP ₹5499) and upgrade your water system in minutes. Tap the Califnco app, add to cart, and enjoy uninterrupted clean water today! 📲",
+    "whatsappCaption": "🚨 ForcePro 300 GPD at ₹3799 only! Order now on the Califnco app. 💧",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#CommercialPump",
+      "#ROPump",
+      "#PureWater",
+      "#OfficeWater",
+      "#RestaurantSupplies",
+      "#HealthyHydration",
+      "#IndiaMade",
+      "#CleanWaterIndia",
+      "#WaterTech",
+      "#PumpPower",
+      "#EcoFriendly"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1797940721072",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-22T11:58:41.072Z"
+  },
+  {
     "id": "auto-1797855197449",
     "productId": "clf-pmp-001",
     "productName": "Califnco TurboFlow 100 GPD RO Booster Pump",
