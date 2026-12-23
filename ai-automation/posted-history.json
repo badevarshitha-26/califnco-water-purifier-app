@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1798026311448",
+    "productId": "clf-pmp-003",
+    "productName": "Califnco SilentJet 75 GPD Domestic RO Pump",
+    "imageUrl": "https://i.ibb.co/bRyLv7rL/pump-100gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-003-1798026295174.jpg",
+    "caption": "💧 Meet the silent hero of your kitchen – the Califnco SilentJet 75 GPD Domestic RO Pump! With a reliable 24V DC diaphragm pump and anti‑vibration rubber base, it delivers pure water at 75 gallons per day without the noise. 🌟\n\nGrab yours now for just ₹1199 (MRP ₹1999) and enjoy uninterrupted flow. Tap the Califnco app to order and upgrade your home water experience today! 🚀",
+    "whatsappCaption": "SilentJet 75 GPD – just ₹1199! Order now via Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#ROPump",
+      "#IndianHomes",
+      "#HealthyLiving",
+      "#CleanWater",
+      "#BoosterPump",
+      "#KitchenEssentials",
+      "#HomeAppliances",
+      "#EcoFriendly",
+      "#PureWater",
+      "#SmartLiving",
+      "#WaterSafety"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798026311448",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-23T11:45:11.448Z"
+  },
+  {
     "id": "auto-1797940721072",
     "productId": "clf-pmp-002",
     "productName": "Califnco ForcePro 300 GPD Commercial RO Pump",
