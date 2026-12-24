@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1798113055975",
+    "productId": "clf-pmp-004",
+    "productName": "Califnco Solenoid Valve (SV) 24V DC Copper Coil",
+    "imageUrl": "https://i.ibb.co/HTZWGS4T/pump-solenoid-valve.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-004-1798113049809.jpg",
+    "caption": "💧 Upgrade your water system with the Califnco Solenoid Valve (SV) 24V DC Copper Coil – high‑endurance, normally‑closed, 1/4\" push‑fit ports for flawless RO performance. At just ₹329 (MRP ₹599) you get premium copper coil durability without breaking the bank. 🚀\n\nPerfect for modern Indian kitchens and offices, this valve handles up to 120 PSI and ensures clean, safe water every time. Tap into reliability and efficiency – order now via the Califnco app! 📲",
+    "whatsappCaption": "₹329 only (MRP ₹599) – Power your RO with our 24V DC solenoid valve! 🌊 Order via the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#PureWater",
+      "#ROValves",
+      "#HomeAppliance",
+      "#HealthyLiving",
+      "#CleanWater",
+      "#IndianKitchen",
+      "#EcoFriendly",
+      "#WaterSafety",
+      "#SmartHome",
+      "#TechInHome",
+      "#Hydration",
+      "#WaterTech"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798113055975",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-24T11:50:55.975Z"
+  },
+  {
     "id": "auto-1798026311448",
     "productId": "clf-pmp-003",
     "productName": "Califnco SilentJet 75 GPD Domestic RO Pump",
