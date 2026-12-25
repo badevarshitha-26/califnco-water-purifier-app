@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1798199056330",
+    "productId": "clf-pmp-005",
+    "productName": "Califnco ForcePro 400 GPD High-Flow Pump",
+    "imageUrl": "https://i.ibb.co/PZg4G8wn/pump-300gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-005-1798199037499.jpg",
+    "caption": "🚀 Introducing the Califnco ForcePro 400 GPD High‑Flow Pump – your commercial water‑boosting champion! With a sleek 400 GPD tankless design and a powerful 4.0 LPM open flow, it keeps every tap running smooth and steady. 🌊💧\n\n💎 Key specs you’ll love: 24V DC/4A, max pressure 130 PSI, reinforced polyamide head – built for durability and performance. All this for just ₹4,899 (MRP ₹6,999)! 🎉\n\nReady to upgrade your office or kitchen? Tap the Califnco app now and get your ForcePro delivered fast. 👉 Order today and feel the difference!",
+    "whatsappCaption": "🚀 ForcePro 400 GPD only ₹4,899!\nTap the Califnco app & order now!",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#BoosterPump",
+      "#CommercialWater",
+      "#PureWater",
+      "#CleanWater",
+      "#HealthAndWellness",
+      "#OfficeEssentials",
+      "#KitchenTech",
+      "#SafeHydration",
+      "#WaterSolutions",
+      "#GPD400",
+      "#EcoFriendly",
+      "#HydrationBoost"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798199056330",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-25T11:44:16.330Z"
+  },
+  {
     "id": "auto-1798113055975",
     "productId": "clf-pmp-004",
     "productName": "Califnco Solenoid Valve (SV) 24V DC Copper Coil",
