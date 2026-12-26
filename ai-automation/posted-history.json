@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1798283600913",
+    "productId": "clf-pmp-006",
+    "productName": "Califnco 150 GPD Heavy Domestic RO Booster Pump",
+    "imageUrl": "https://i.ibb.co/4n3jQ8dK/pump-100gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-006-1798283595100.jpg",
+    "caption": "💧 Say goodbye to low‑pressure borewell water! The Califnco 150 GPD Heavy Domestic RO Booster Pump is engineered for water with 2000+ ppm TDS, delivering a steady 140 PSI flow straight to your RO system. ⚡️ With a robust 24V DC motor, 100% copper winding and a sleek 3/8\" FPT inlet, it’s built to last and boost performance instantly. 🌟",
+    "whatsappCaption": "Boost your RO at just ₹1,899! Order now via the Califnco app 💦",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#ROBooster",
+      "#CleanWater",
+      "#HealthyLiving",
+      "#IndianHomes",
+      "#BorewellSolution",
+      "#PureWater",
+      "#HomeAppliances",
+      "#EcoFriendly",
+      "#Hydration",
+      "#WaterSafety",
+      "#DrinkPure"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798283600912",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-26T11:13:20.913Z"
+  },
+  {
     "id": "auto-1798199056330",
     "productId": "clf-pmp-005",
     "productName": "Califnco ForcePro 400 GPD High-Flow Pump",
