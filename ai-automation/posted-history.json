@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1798370582156",
+    "productId": "clf-pmp-007",
+    "productName": "Califnco Commercial 36V Auto-Flush Solenoid Valve",
+    "imageUrl": "https://i.ibb.co/NghT69vN/pump-solenoid-valve.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-007-1798370568628.jpg",
+    "caption": "🚀 Upgrade your RO setup with the Califnco Commercial 36V Auto‑Flush Solenoid Valve! Built with a rugged 3/8‑inch brass‑port and glass‑filled nylon body, it delivers reliable performance for 50‑100 LPH plants. 💧💪\n\n💰 Grab it now for just ₹649 (MRP ₹999) and enjoy continuous duty at 150 PSI. Order instantly via the Califnco app and keep your water pure, pressure perfect, and business flowing! 📲✨",
+    "whatsappCaption": "🔥 Califnco 36V Auto‑Flush Valve – only ₹649! Order now on the Califnco app. 📲",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#ROPlant",
+      "#CleanWaterIndia",
+      "#HealthyLiving",
+      "#OfficeWater",
+      "#KitchenEssentials",
+      "#PureWater",
+      "#WaterSafety",
+      "#EcoFriendly",
+      "#MadeInIndia",
+      "#WaterTech",
+      "#Hydration"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798370582156",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-27T11:23:02.156Z"
+  },
+  {
     "id": "auto-1798283600913",
     "productId": "clf-pmp-006",
     "productName": "Califnco 150 GPD Heavy Domestic RO Booster Pump",
