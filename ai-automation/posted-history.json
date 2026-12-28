@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1798464976701",
+    "productId": "clf-pmp-008",
+    "productName": "Califnco 600 GPD Direct-Flow Tankless Pump",
+    "imageUrl": "https://i.ibb.co/NdN5fCD4/pump-300gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-008-1798464970264.jpg",
+    "caption": "🚀 Boost your water flow with the new Califnco 600 GPD Direct‑Flow Tankless Pump! Perfect for under‑sink purifiers, it delivers 5 LPM at 135 PSI while staying whisper‑quiet < 52 dB. 💧💪\n\nUpgrade your home or office today – tap the Califnco app, add to cart, and enjoy pure, high‑pressure water in seconds! 📲🛒",
+    "whatsappCaption": "💧 Califnco 600 GPD Pump – just ₹6,299 (MRP ₹8,499)! Order now on the Califnco app for instant delivery. 📲",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#BoosterPump",
+      "#TanklessPump",
+      "#CleanWater",
+      "#HealthyLiving",
+      "#HomeAppliances",
+      "#KitchenEssentials",
+      "#OfficeSolutions",
+      "#PureWaterIndia",
+      "#WaterHealth",
+      "#EcoFriendlyLiving",
+      "#GadgetIndia",
+      "#MakeLifeEasy"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798464976700",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-28T13:36:16.701Z"
+  },
+  {
     "id": "auto-1798370582156",
     "productId": "clf-pmp-007",
     "productName": "Califnco Commercial 36V Auto-Flush Solenoid Valve",
