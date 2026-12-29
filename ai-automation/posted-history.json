@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-1798549051527",
+    "productId": "clf-pmp-009",
+    "productName": "Califnco High & Low Pressure Switch Combo (HPS+LPS)",
+    "imageUrl": "https://i.ibb.co/RGxfDnvW/pump-solenoid-valve.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-009-1798549045031.jpg",
+    "caption": "Say goodbye to pump dry‑runs and tank bursts! 🚫💧 The Califnco High & Low Pressure Switch Combo (HPS+LPS) shields your system with twin safety switches, delivering peace of mind and flawless flow.\n\nGrab it now for just ₹449 (MRP ₹749) and keep your water pure, your pump happy. 📲 Order instantly via the Califnco app and upgrade your home’s hydration game!",
+    "whatsappCaption": "💥 Twin safety switches for only ₹449!\nOrder now on the Califnco app 📱",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#PureWater",
+      "#HealthyLiving",
+      "#HomeEssentials",
+      "#KitchenUpgrade",
+      "#EcoFriendly",
+      "#SafeWater",
+      "#PumpProtection",
+      "#PressureSwitch",
+      "#WaterSafety",
+      "#IndianHomes",
+      "#CleanWater",
+      "#StayHydrated"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798549051526",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-29T12:57:31.527Z"
+  },
+  {
     "id": "auto-1798464976701",
     "productId": "clf-pmp-008",
     "productName": "Califnco 600 GPD Direct-Flow Tankless Pump",
