@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1798632586462",
+    "productId": "clf-pmp-010",
+    "productName": "Califnco 24V Pump Head Replacement Repair Kit",
+    "imageUrl": "https://i.ibb.co/hRfFxSfG/pump-100gpd.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-pmp-010-1798632580425.jpg",
+    "caption": "🚀 Boost your home’s water flow with the Califnco 24V Pump Head Replacement Repair Kit! 🎉 This universal 75/100 GPD diaphragm pump head comes complete with screws, diaphragm, bearings, and a sturdy EPDM + Polyamide build—everything you need for a hassle‑free upgrade. 🌟 Say goodbye to low pressure and hello to steady, pure water at up to 125 PSI.\n\n🛒 Grab yours now for just ₹549 (MRP ₹899) and revive your booster pump in minutes. Order instantly via the Califnco app and enjoy uninterrupted, fresh water every day! 📲",
+    "whatsappCaption": "💧 Califnco 24V Pump Head Kit – only ₹549! Order now on the Califnco app. 📱",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#BoosterPump",
+      "#HomeEssentials",
+      "#CleanWater",
+      "#IndianHomes",
+      "#HealthyLiving",
+      "#WaterSafety",
+      "#EcoFriendly",
+      "#PumpRepair",
+      "#DIYRepair",
+      "#StayHydrated",
+      "#PureIndia"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798632586462",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-30T12:09:46.462Z"
+  },
+  {
     "id": "auto-1798549051527",
     "productId": "clf-pmp-009",
     "productName": "Califnco High & Low Pressure Switch Combo (HPS+LPS)",
