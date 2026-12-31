@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1798720735235",
+    "productId": "clf-flt-001",
+    "productName": "Califnco UltraPure 100 GPD RO Membrane (3000 TDS)",
+    "imageUrl": "https://i.ibb.co/hF4kD94g/filter-ro-membrane.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-flt-001-1798720723721.jpg",
+    "caption": "💧 Upgrade your sip game with the Califnco UltraPure 100 GPD RO Membrane – a 13‑layer TFC spiral‑wound marvel that knocks out 97% of salts, even at 3000 ppm TDS! 🌟\n\n✨ Compact 1812 Universal size fits any kitchen or office, delivering 15 L per hour of pure, fresh water. All this premium performance for just ₹999 (MRP ₹1799) – a true game‑changer for healthy living.\n\n🚀 Ready for crystal‑clear hydration? Tap the Califnco app, add to cart, and enjoy pure water at the push of a button!",
+    "whatsappCaption": "Pure water at just ₹999! 🌊 Order now via the Califnco app.",
+    "hashtags": [
+      "#Califnco",
+      "#PureWaterIndia",
+      "#ROmembrane",
+      "#CleanDrinkingWater",
+      "#IndianHomes",
+      "#HealthyLiving",
+      "#WaterPurifier",
+      "#TFCmembrane",
+      "#3000TDS",
+      "#ZeroSalt",
+      "#EcoFriendlyIndia",
+      "#HomeEssentials",
+      "#KitchenUpgrade"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798720735235",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2026-12-31T12:38:55.235Z"
+  },
+  {
     "id": "auto-1798632586462",
     "productId": "clf-pmp-010",
     "productName": "Califnco 24V Pump Head Replacement Repair Kit",
