@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-1798808737511",
+    "productId": "clf-flt-002",
+    "productName": "Califnco Spun PP Sediment Filter Pack of 4 (5 Micron)",
+    "imageUrl": "https://i.ibb.co/0y7RjCZ7/filter-pp-sediment.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-flt-002-1798808723687.jpg",
+    "caption": "🚰 Upgrade your water game with the Califnco Spun PP Sediment Filter Pack! 4 high‑efficiency 5‑micron cartridges, 10‑inch universal fit, and 100% virgin PP melt‑blown material ensure every drop is crystal‑clear. 🌟\n\n💧 Perfect for Indian kitchens and offices – lightweight yet heavy‑grade protection against sand, rust, and sediments. All this at just ₹449 (MRP ₹799) – a pure savings splash! 💸\n\n🛒 Tap the Califnco app now and secure your pack. Pure water, pure peace of mind!",
+    "whatsappCaption": "💧Califnco Sediment Filter Pack – 4 pcs @ ₹449! Order via the Califnco app now!",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifierIndia",
+      "#CleanWater",
+      "#HealthyLiving",
+      "#HomeEssentials",
+      "#KitchenGoals",
+      "#PureWater",
+      "#SedimentFilter",
+      "#EcoFriendly",
+      "#IndianHomes",
+      "#StayHydrated",
+      "#WaterSafety",
+      "#FilterLife"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798808737511",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2027-01-01T13:05:37.511Z"
+  },
+  {
     "id": "auto-1798720735235",
     "productId": "clf-flt-001",
     "productName": "Califnco UltraPure 100 GPD RO Membrane (3000 TDS)",
