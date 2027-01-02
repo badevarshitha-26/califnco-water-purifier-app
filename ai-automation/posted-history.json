@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-1798890137937",
+    "productId": "clf-flt-003",
+    "productName": "Califnco CocoBlock CTO Activated Carbon Filter",
+    "imageUrl": "https://i.ibb.co/tPBxkzpZ/filter-carbon-cto.webp",
+    "localImage": "/home/runner/work/califnco-water-purifier-app/califnco-water-purifier-app/ai-automation/output/daily-clf-flt-003-1798890132651.jpg",
+    "caption": "💧 Meet the power of nature in every sip! The Califnco CocoBlock CTO Activated Carbon Filter boasts an Iodine‑1050 coconut‑shell carbon block that annihilates chlorine, stubborn odors, and VOCs, delivering crisp, pure water every time. 🌿✨\n\n💰 Now at just ₹399 (MRP ₹699) you get 6000 L of flawless filtration in a sleek 10‑inch standard size. Ready to upgrade your H₂O game? Tap the Califnco app, add to cart, and enjoy cleaner water instantly! 📲🛒",
+    "whatsappCaption": "₹399 only (MRP ₹699) – Upgrade to pure water now! Order via the Califnco app 🚀",
+    "hashtags": [
+      "#Califnco",
+      "#WaterPurifier",
+      "#PureWater",
+      "#CoconutCarbon",
+      "#HealthyLiving",
+      "#India",
+      "#CleanWater",
+      "#EcoFriendly",
+      "#KitchenEssentials",
+      "#OfficeWellness",
+      "#StayHydrated",
+      "#WaterFilter",
+      "#ZeroChlorine",
+      "#VOCFree",
+      "#OdorFree"
+    ],
+    "captionProvider": "Groq (openai/gpt-oss-120b)",
+    "imageProvider": "Hugging Face FLUX.1-schnell (ZeroGPU Space)",
+    "instagramStatus": "Simulated",
+    "instagramPostId": "ig_sim_1798890137937",
+    "whatsappStatus": "Skipped",
+    "executedAt": "2027-01-02T11:42:17.937Z"
+  },
+  {
     "id": "auto-1798808737511",
     "productId": "clf-flt-002",
     "productName": "Califnco Spun PP Sediment Filter Pack of 4 (5 Micron)",
